@@ -21,9 +21,16 @@ NX = [1, 4770, 12066, 28849, 29643, 7353, 29624, 23429, 16453, 5926, 986]
 Ex3 = [{29111}, {19074}, {20356}, {1109}... (the length of this list is 30)   
 Ex2 = [{29111}, {19074}, {20356}, {1109}... (the length of this list is 30)    
 NX  = [{29111}, {19074}, {20356}, {1109}... (the length of this list is 30)
-```
+```  
 
+**method:** `connected_component(387)`(return the connected component that contain 387)
 
+**output:**  
+```sh
+Ex3 = [378]   
+Ex2 = [378]    
+NX  = [{378}]
+``` 
  
 
 
