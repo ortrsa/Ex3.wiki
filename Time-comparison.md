@@ -26,7 +26,7 @@
 
 ![connected_components](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/connected_components.png)
 
-**method:** `is_connected(1 to 2)`  
+**method:** `shortest_path(1 to 2)`  
 
 |              | 30000_240000  | 20000_160000  | 10000_80000  | 1000_8000  | 100_800  | 10_80  |
 | -------------|:-----:|:-----:|:-----:|:-----:|:-------------:| :-----:|
@@ -34,5 +34,5 @@
 | **Ex2**      | 0.135 | 0.051 | 0.045 | 0.001 | 0.001 | 0.0000 |
 | **networkX** | 0.149 | 0.029 | 0.042 | 0.001 | 0.0000 | 0.0000 |
 
-![is_connected](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/is_connected.png)
+![shortest_path](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/shortest%20path.png)
  
