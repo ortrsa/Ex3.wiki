@@ -62,5 +62,35 @@ Ex2 = [1209]
 NX  = [{1209}]
 ``` 
 
+**graph - "G_10000_80000_0.json":**  
+
+**method:** `shortest_path(1,2)`(from 1 to 2)
+
+**output:**  
+```sh
+Ex3 = [1, 3224, 5265, 7194, 3059, 8164, 317, 9154, 5922, 1818, 2143, 2]   
+Ex2 = [1, 3224, 5265, 7194, 3059, 8164, 317, 9154, 5922, 1818, 2143, 2]  
+NX = [1, 3224, 5265, 7194, 3059, 8164, 317, 9154, 5922, 1818, 2143, 2]
+```  
+  
+
+**method:** `connected_components()`(return the number of connected components in the graph)  
+
+**output:**  
+```sh
+Ex3 = [{3457}, {71}, {4147}, {1628}... (the length of this list is 12)   
+Ex2 = [{3457}, {71}, {4147}, {1628}... (the length of this list is 12)    
+NX  = [{3457}, {71}, {4147}, {1628}... (the length of this list is 12)
+```  
+
+**method:** `connected_component(71)`(return the connected component that contain 71)
+
+**output:**  
+```sh
+Ex3 = [71]   
+Ex2 = [71]    
+NX  = [{71}]
+``` 
+
 
  
