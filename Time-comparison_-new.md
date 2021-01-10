@@ -34,5 +34,5 @@
 | **Ex2**      | 0.135 | 0.051 | 0.045 | 0.001 | 0.001 | 0.0000 |
 | **networkX** | 0.149 | 0.029 | 0.042 | 0.001 | 0.0000 | 0.0000 |
 
-![shortest_path](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/shortest%20path%201%20.png)
+![shortest_path](https://github.com/ortrsa/Ex3/blob/master/img/shortest%20path%201.png?raw=true)
  
