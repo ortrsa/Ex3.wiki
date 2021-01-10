@@ -24,7 +24,7 @@
 | **Ex2**      | 1.347 | 0.784 | 0.290 | 0.009 | 0.0009 | 0.0004 |
 | **networkX** | 0.34 | 0.201 | 0.098 | 0.007 | 0.001 | 0.0000 |
 
-![connected_components](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/connected%20components%201%20.png)
+![connected_components](https://github.com/ortrsa/Ex3/blob/master/img/connected%20components%201.png?raw=true)
 
 **method:** `shortest_path(1 to 2)`  
 
