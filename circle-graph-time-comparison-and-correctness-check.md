@@ -1,3 +1,5 @@
+example of correctness check and time comparison output with Ex3 and networkX:
+
 ```
 ---- ../tests/G_30000_240000_1.json ----
 -- connected_component(3) --
