@@ -1,4 +1,4 @@
-Class : DiGraph  
+### Class : DiGraph  
 This class implements GraphInterface functions which we will explain.  
 but first a little bit about this class , it represents a directed weighted graph by few data structures  
 the graph nodes are being saved at a dictionary that has key with nodes id and value of the node himself (we created him at NodeData Class), then we saved his edges at a dictionary as well that as a key he saves nodes id and each key has another dictionary as a value at that dictionary we find the node id as a key (the node that the first node is pointing at) and his value will be the weight of the edge, at the same way we saved another dictionary that shows for each node which nodes points on him.  
@@ -15,7 +15,7 @@ now we'll explain about he class functions :
 
 
 
-Class : GraphAlgo  
+### Class : GraphAlgo  
 This class implements GrapAlgoInterface functions which we'll now explain.  
 in this class we are using functions on the graphs we create.
 - `shortest_path(id1: int, id2: int)` : returns a tuple with two elements one is the shortest distance that we can go from one wanted node to the other, and the second one is a list of nodes id's that we will need to go trough to get the distance we got.  
@@ -27,5 +27,5 @@ this function use dijkstra algorithm.
   
 
 
-Class : network  
+### Class : network  
 This class was made only to use networkX 
