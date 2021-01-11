@@ -25,4 +25,7 @@ this function use dijkstra algorithm.
 - `save_from_json()` : saves a graph as a json file.  
 - `load_from_json()` : loads a json file into a new graph.   
   
--  
+
+
+Class : network  
+This class was made only to use networkX 
