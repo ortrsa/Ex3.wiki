@@ -17,5 +17,12 @@ now we'll explain about he class functions :
 
 Class : GraphAlgo  
 This class implements GrapAlgoInterface functions which we'll now explain.  
+in this class we are using functions on the graphs we create.
+- `shortest_path(id1: int, id2: int)` : returns a tuple with two elements one is the shortest distance that we can go from one wanted node to the other, and the second one is a list of nodes id's that we will need to go trough to get the distance we got.  
+this function use dijkstra algorithm.  
+- `connected_component(self, id1: int)` : returns the Strongly connected nodes with the wanted node at a list of nodes.  
+- `connected_components()` : returns a list of lists of all the Strongly connected nodes at the graph.  
+- `save_from_json()` : saves a graph as a json file.  
+- `load_from_json()` : loads a json file into a new graph.   
   
 -  
