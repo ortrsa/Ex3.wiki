@@ -14,7 +14,7 @@
 | **Ex2**      | 0.244 | 0.136 | 0.056 | 0.006 | 0.0002 | 0.0004 |
 | **networkX** | 0.313 | 0.177 | 0.093 | 0.006 | 0.0007 | 0.0007 |
 
-![connected_component](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/connected_component.png)
+![connected_component](https://github.com/ortrsa/Ex3/blob/master/img/connected_component.png)
 
 **method:** `connected_components`  
 
@@ -24,7 +24,7 @@
 | **Ex2**      | 1.347 | 0.784 | 0.290 | 0.009 | 0.0009 | 0.0004 |
 | **networkX** | 0.34 | 0.201 | 0.098 | 0.007 | 0.001 | 0.0000 |
 
-![connected_components](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/connected_components.png)
+![connected_components](https://github.com/ortrsa/Ex3/blob/master/img/connected_components.png)
 
 **method:** `shortest_path(1 to 2)`  
 
@@ -34,5 +34,5 @@
 | **Ex2**      | 0.135 | 0.051 | 0.045 | 0.001 | 0.001 | 0.0000 |
 | **networkX** | 0.149 | 0.029 | 0.042 | 0.001 | 0.0000 | 0.0000 |
 
-![shortest_path](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/shortest%20path.png)
+![shortest_path](https://github.com/ortrsa/Ex3/blob/master/img/shortest%20path.png)
  
