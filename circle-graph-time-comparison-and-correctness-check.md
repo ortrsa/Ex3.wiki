@@ -1,5 +1,5 @@
 ### in this page we will see that all the result are the same in all cases:
-**correctness check output with Ex3 and networkX:**
+**Ex3 and networkX output :**
 
 ```
 ---- ../tests/G_30000_240000_1.json ----
