@@ -17,7 +17,7 @@
 
 
 
-![connected_component](https://raw.githubusercontent.com/ortrsa/Ex3/master/img/connected%20component%201%20.png)
+![connected_component](https://github.com/ortrsa/Ex3/blob/master/img/connected%20component%201.png)
 
 **method:** `connected_components`  
 
